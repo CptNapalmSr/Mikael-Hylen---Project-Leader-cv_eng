@@ -1,0 +1,109 @@
+ /* Global styles */
+body {
+    font-family: "Helvetica Neue", Helvetica, Arial, sans-serif;
+    font-weight: 700; /* Bold */
+    margin: 0;
+    background: #000000; /* Jet black */
+    color: #ffffff; /* White text */
+    line-height: 1.6;
+}
+
+/* Header */
+header {
+    background: #000000;
+    color: #ffffff;
+    padding: 40px 20px;
+    text-align: center;
+    border-bottom: 1px solid #222;
+}
+
+header h1 {
+    margin-bottom: 5px;
+    letter-spacing: 1px;
+}
+
+.subtitle {
+    font-size: 1.1em;
+    opacity: 0.85;
+}
+
+.contact a {
+    color: #ffffff;
+    text-decoration: underline;
+}
+
+/* Navigation */
+nav {
+    background: #000000;
+    padding: 12px;
+    text-align: center;
+    border-bottom: 1px solid #222;
+    position: sticky;
+    top: 0;
+}
+
+nav button {
+    margin: 5px;
+    padding: 10px 16px;
+    border: 1px solid #ffffff;
+    background: transparent;
+    color: #ffffff;
+    cursor: pointer;
+    border-radius: 4px;
+    font-weight: 700;
+}
+
+nav button:hover {
+    background: #ffffff;
+    color: #000000;
+}
+
+/* Sections */
+section {
+    max-width: 900px;
+    margin: 40px auto;
+    background: #000000;
+    padding: 30px;
+    border-bottom: 1px solid #222;
+}
+
+h2 {
+    border-bottom: 2px solid #ffffff;
+    padding-bottom: 6px;
+    margin-bottom: 20px;
+    letter-spacing: 0.5px;
+}
+
+h3 {
+    margin-top: 25px;
+    letter-spacing: 0.3px;
+}
+
+/* Job meta text */
+.job span {
+    font-size: 0.9em;
+    color: #cccccc;
+}
+
+/* Lists */
+ul {
+    padding-left: 20px;
+}
+
+li {
+    margin-bottom: 8px;
+}
+
+/* Links */
+a {
+    color: #ffffff;
+}
+
+/* Footer */
+footer {
+    text-align: center;
+    padding: 25px;
+    background: #000000;
+    color: #ffffff;
+    border-top: 1px solid #222;
+}
